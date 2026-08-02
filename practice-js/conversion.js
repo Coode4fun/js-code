@@ -44,3 +44,14 @@ String conversion
 45 => "45"...
 true => "true"....
 */
+
+
+// console.log("1" + 2 +2)
+// console.log(1+1+"2")
+// console.log(true)
+
+value = 12
+console.log(++value)
+console.log(value)
+console.log(value++)
+console.log(value)
